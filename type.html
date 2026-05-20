@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokédex Nox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Pokédex Nox</h1>
+
+<input id="search" placeholder="Pesquisar Pokémon">
+
+<section id="container"></section>
+
+<div id="modal" class="modal" onclick="closeModal()">
+  <div class="modal-card" onclick="event.stopPropagation()">
+    <img id="mImg">
+    <h2 id="mName"></h2>
+    <p id="mInfo"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
